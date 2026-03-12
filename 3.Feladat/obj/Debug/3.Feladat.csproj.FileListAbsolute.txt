@@ -1,0 +1,8 @@
+C:\Users\tanulo\source\repos\Javito_dolgozat\3.Feladat\bin\Debug\3.Feladat.exe.config
+C:\Users\tanulo\source\repos\Javito_dolgozat\3.Feladat\bin\Debug\3.Feladat.exe
+C:\Users\tanulo\source\repos\Javito_dolgozat\3.Feladat\bin\Debug\3.Feladat.pdb
+C:\Users\tanulo\source\repos\Javito_dolgozat\3.Feladat\obj\Debug\3.Feladat.csproj.AssemblyReference.cache
+C:\Users\tanulo\source\repos\Javito_dolgozat\3.Feladat\obj\Debug\3.Feladat.csproj.SuggestedBindingRedirects.cache
+C:\Users\tanulo\source\repos\Javito_dolgozat\3.Feladat\obj\Debug\3.Feladat.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\source\repos\Javito_dolgozat\3.Feladat\obj\Debug\3.Feladat.exe
+C:\Users\tanulo\source\repos\Javito_dolgozat\3.Feladat\obj\Debug\3.Feladat.pdb
